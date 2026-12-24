@@ -1,0 +1,5 @@
+*.class
+build/
+.gradle/
+!app/adam-debug.keystore
+!*.keystore
